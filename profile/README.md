@@ -39,9 +39,9 @@ This organization hosts self-contained manuscripts and reproducible computationa
 
 ## Public Works（公開リポジトリ）
 
-| Status | Work | Focus | Repository |
+| Status | Work | Focus | Repository & DOI |
 | :--- | :--- | :--- | :--- |
-| Author Preprint (Submitted Dec 2026) | *Maximum Cliques in Elevating Graphs of Boolean and Subspace Lattices* | Extremal combinatorics, Boolean & subspace lattices, transfer systems | [paper-maximum-cliques-elevating-graphs](https://github.com/ubukata-research/paper-maximum-cliques-elevating-graphs) |
+| Author Preprint (Submitted Dec 2026) | *Maximum Cliques in Elevating Graphs of Boolean and Subspace Lattices* | Extremal combinatorics, Boolean & subspace lattices, transfer systems | [paper-maximum-cliques-elevating-graphs](https://github.com/ubukata-research/paper-maximum-cliques-elevating-graphs)<br>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25685888.svg)](https://doi.org/10.5281/zenodo.25685888) |
 
 Additional manuscripts and verification packages are made public incrementally upon preprint or publication release.
 
